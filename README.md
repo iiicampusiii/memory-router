@@ -1,5 +1,7 @@
 # memory-router
 
+![Social preview](docs/assets/social-preview.png)
+
 <div align="center">
 <img src="docs/assets/architecture.svg" alt="memory-router layered recall" width="760">
 </div>
@@ -10,7 +12,7 @@ Built by
 
 كامبُوس
 
-Hy4 MIT licensed. No network. No paid embedding service.
+iiicamposiii MIT licensed. No network. No paid embedding service.
 
 ## What problem does it solve?
 
@@ -56,4 +58,4 @@ MIT — see LICENSE. Built with care by
 
 كامبُوس
 
-Hy4
+iiicamposiii
