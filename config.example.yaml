@@ -1,0 +1,4 @@
+episodic_file: memories/episodic.jsonl
+semantic_file: memories/semantic.md
+max_episodic_chars: 2500
+max_semantic_chars: 1500
